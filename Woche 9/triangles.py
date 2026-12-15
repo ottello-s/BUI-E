@@ -1,5 +1,8 @@
 from Vertex import Vertex
-from Woche09_ClashDetection.Angabe.Facet import Facet
+from Facet import Facet
+#from Woche09_ClashDetection.Angabe.Facet import Facet
+import matplotlib.pyplot as plt
+
 
 v_1 = Vertex(0, 0, 0)
 v_2 = Vertex(0, 0, 3)
@@ -36,6 +39,11 @@ triangle_4 = Facet(v_10, v_11, v_12)
 triangle_5 = Facet(v_13, v_14, v_15)
 triangle_6 = Facet(v_21, v_22, v_23)
 triangle_7 = Facet(v_24, v_25, v_26)
+
+#fig = plt.figure()
+#ax = fig.add_subplot(111, projection="3d")
+# triangle_1.show()
+# triangle_4.show()
 
 print("Intersection between triangles 1 and 2: ", triangle_1.test_intersection(triangle_2))
 print("Intersection between triangles 1 and 3: ", triangle_1.test_intersection(triangle_3))
